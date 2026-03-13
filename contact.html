@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | PearlDent Luxury Dental Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo"><span class="logo-gem">◆</span><span class="logo-name">PearlDent</span><span class="logo-sub">Luxury Dental Studio</span></a>
+      <ul class="nav-links" id="navLinks"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="blog.html">Blog</a></li><li><a href="appointment.html">Appointment</a></li><li><a href="contact.html" class="active">Contact</a></li></ul>
+      <div class="nav-right"><button class="theme-toggle" id="themeToggle">☀️</button><a href="appointment.html" class="btn-nav-premium">Book Now</a><button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button></div>
+    </div>
+  </nav>
+  <div class="page-hero-premium"><span class="eyebrow-text">Get in Touch</span><h1>Contact <em>PearlDent</em></h1><div class="ph-breadcrumb"><a href="index.html">Home</a> <span>/</span> Contact</div></div>
+
+  <section class="contact-luxury">
+    <div class="container">
+      <div class="cl-grid">
+        <div class="cl-info">
+          <h2>Visit Our Studio</h2>
+          <div class="cli-item"><span>📍</span><div><strong>Address</strong><p>14, Bandra Kurla Complex,<br/>Bandra East, Mumbai – 400 051</p></div></div>
+          <div class="cli-item"><span>📞</span><div><strong>Phone</strong><p>+91 99887 76655</p><small>Emergency: 24/7</small></div></div>
+          <div class="cli-item"><span>📧</span><div><strong>Email</strong><p>hello@pearldent.in</p></div></div>
+          <div class="cli-item"><span>🕐</span><div><strong>Studio Hours</strong><p>Mon–Sat: 10AM – 8PM<br/>Sunday: 11AM – 4PM</p></div></div>
+          <div class="cl-map"><div class="cl-map-inner"><span>📍</span><p>14, BKC, Mumbai</p><small>Google Maps Placeholder</small></div></div>
+        </div>
+        <div class="cl-form-wrap">
+          <h2>Send a Message</h2>
+          <form class="cl-form" id="contactLuxForm">
+            <div class="laf-row"><div class="laf-group"><label>Name *</label><input type="text" placeholder="Your full name" required /></div><div class="laf-group"><label>Phone *</label><input type="tel" placeholder="+91 XXXXX XXXXX" required /></div></div>
+            <div class="laf-group"><label>Email</label><input type="email" placeholder="your@email.com" /></div>
+            <div class="laf-group"><label>Subject</label><select><option>General Inquiry</option><option>Appointment Query</option><option>Treatment Costs</option><option>Partnership</option><option>Other</option></select></div>
+            <div class="laf-group"><label>Message *</label><textarea rows="5" placeholder="How can we help you?" required></textarea></div>
+            <button type="submit" class="btn-pearl full-pearl">Send Message</button>
+            <div class="cl-success" id="clSuccess">✅ Thank you! We'll respond within 4 hours.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><div class="footer-top-grid"><div class="footer-brand"><div class="logo footer-logo"><span class="logo-gem">◆</span><span class="logo-name">PearlDent</span></div><p>Mumbai's most trusted luxury dental studio.</p><div class="social-row"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">YouTube</a></div></div><div><h4>Navigation</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="blog.html">Blog</a></li><li><a href="appointment.html">Appointment</a></li><li><a href="contact.html">Contact</a></li></ul></div><div><h4>Contact</h4><ul><li>📍 14, BKC, Mumbai 400051</li><li>📞 +91 99887 76655</li><li>📧 hello@pearldent.in</li></ul></div></div><div class="footer-bottom-bar"><p>© 2025 PearlDent Luxury Dental Studio. All rights reserved.</p></div></div></footer>
+  <div class="chatbot-btn" id="chatbotBtn"><span class="chatbot-icon">💬</span></div>
+  <div class="chatbot-window" id="chatbotWindow"><div class="chatbot-header"><div class="chatbot-avatar">🤖</div><div><strong>Pearl AI</strong><small>Usually replies instantly</small></div><button class="chatbot-close" id="chatbotClose">×</button></div><div class="chatbot-messages" id="chatMessages"><div class="chat-msg bot">Hi! How can I help you today?</div></div><div class="chatbot-input"><input type="text" id="chatInput" placeholder="Type your message…" /><button id="chatSend">➤</button></div></div>
+  <script src="script.js"></script>
+</body>
+</html>

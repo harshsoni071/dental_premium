@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Appointment | PearlDent Luxury Dental Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo"><span class="logo-gem">◆</span><span class="logo-name">PearlDent</span><span class="logo-sub">Luxury Dental Studio</span></a>
+      <ul class="nav-links" id="navLinks"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="blog.html">Blog</a></li><li><a href="appointment.html" class="active">Appointment</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <div class="nav-right"><button class="theme-toggle" id="themeToggle">☀️</button><a href="appointment.html" class="btn-nav-premium">Book Now</a><button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button></div>
+    </div>
+  </nav>
+  <div class="page-hero-premium"><span class="eyebrow-text">Reserve Your Visit</span><h1>Book an <em>Appointment</em></h1><div class="ph-breadcrumb"><a href="index.html">Home</a> <span>/</span> Appointment</div></div>
+
+  <section class="appt-luxury-section">
+    <div class="container">
+      <div class="appt-luxury-grid">
+        <div class="appt-sidebar">
+          <h3>Why Choose PearlDent?</h3>
+          <ul class="appt-why">
+            <li><span>🏆</span><div><strong>Award-Winning Care</strong><p>Mumbai's Best Dental Studio 2023 & 2024</p></div></li>
+            <li><span>🔬</span><div><strong>Cutting-Edge Technology</strong><p>3D scanning, digital X-rays, laser dentistry</p></div></li>
+            <li><span>😌</span><div><strong>Zero Pain Guarantee</strong><p>Advanced anaesthesia and sedation options</p></div></li>
+            <li><span>📋</span><div><strong>Personalised Plans</strong><p>Every treatment is tailored to your unique needs</p></div></li>
+            <li><span>💳</span><div><strong>Flexible Payment</strong><p>0% EMI plans up to 18 months</p></div></li>
+          </ul>
+          <div class="appt-contact-mini">
+            <p>Prefer to call?</p>
+            <a href="tel:+919988776655" class="appt-phone">📞 +91 99887 76655</a>
+          </div>
+        </div>
+        <div class="appt-form-luxury">
+          <h2>Reserve Your Consultation</h2>
+          <p class="appt-subtitle">Complete the form and we'll confirm within 2 hours.</p>
+          <form id="luxuryApptForm">
+            <div class="laf-step active" id="step1">
+              <h4>Step 1 — Personal Information</h4>
+              <div class="laf-row"><div class="laf-group"><label>First Name *</label><input type="text" placeholder="First name" required /></div><div class="laf-group"><label>Last Name *</label><input type="text" placeholder="Last name" required /></div></div>
+              <div class="laf-row"><div class="laf-group"><label>Phone *</label><input type="tel" placeholder="+91 XXXXX XXXXX" required /></div><div class="laf-group"><label>Email *</label><input type="email" placeholder="your@email.com" required /></div></div>
+              <div class="laf-row"><div class="laf-group"><label>Date of Birth</label><input type="date" /></div><div class="laf-group"><label>Gender</label><select><option>Prefer not to say</option><option>Male</option><option>Female</option><option>Other</option></select></div></div>
+              <button type="button" class="btn-pearl" onclick="nextStep(2)">Next: Choose Treatment →</button>
+            </div>
+            <div class="laf-step" id="step2">
+              <h4>Step 2 — Treatment & Timing</h4>
+              <div class="laf-group"><label>Treatment Required *</label>
+                <select required>
+                  <option value="">Select a treatment</option>
+                  <option>Smile Makeover Consultation</option><option>Invisible Aligners</option><option>Dental Implants</option><option>Porcelain Veneers</option><option>Teeth Whitening</option><option>Root Canal</option><option>General Checkup</option><option>Paediatric Dentistry</option><option>Emergency</option>
+                </select>
+              </div>
+              <div class="laf-group"><label>Preferred Doctor</label><select><option>No preference</option><option>Dr. Aanya Kapoor (Cosmetics)</option><option>Dr. Raj Malhotra (Surgery/Implants)</option><option>Dr. Priya Menon (Orthodontics)</option><option>Dr. Sanjay Iyer (Root Canal)</option></select></div>
+              <div class="laf-row"><div class="laf-group"><label>Preferred Date *</label><input type="date" id="luxDate" required /></div><div class="laf-group"><label>Preferred Time *</label><select required><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>2:00 PM</option><option>3:00 PM</option><option>4:00 PM</option><option>5:00 PM</option><option>6:00 PM</option><option>7:00 PM</option></select></div></div>
+              <div class="laf-group"><label>Is this your first visit? *</label><div class="radio-row"><label><input type="radio" name="fv" value="yes" checked /> Yes – New Patient</label><label><input type="radio" name="fv" value="no" /> No – Returning Patient</label></div></div>
+              <div class="step2-btns"><button type="button" class="btn-ghost-step" onclick="nextStep(1)">← Back</button><button type="button" class="btn-pearl" onclick="nextStep(3)">Next: Additional Info →</button></div>
+            </div>
+            <div class="laf-step" id="step3">
+              <h4>Step 3 — Additional Information</h4>
+              <div class="laf-group"><label>Current Concern / Complaint</label><textarea rows="4" placeholder="Describe your dental concern, symptoms, or what you'd like to achieve…"></textarea></div>
+              <div class="laf-group"><label>Medical Conditions (if any)</label><input type="text" placeholder="e.g. Diabetes, hypertension, blood thinners…" /></div>
+              <div class="laf-group"><label>How did you hear about us?</label><select><option>Google Search</option><option>Instagram</option><option>Facebook</option><option>Friend / Family referral</option><option>Practo</option><option>JustDial</option><option>Other</option></select></div>
+              <div class="laf-group laf-check"><label><input type="checkbox" required /> I agree to the <a href="#">Privacy Policy</a> and <a href="#">Terms</a>.</label></div>
+              <div class="step2-btns"><button type="button" class="btn-ghost-step" onclick="nextStep(2)">← Back</button><button type="submit" class="btn-pearl">Confirm Reservation ✓</button></div>
+            </div>
+            <div class="laf-success" id="lafSuccess">
+              <div class="success-icon">✅</div>
+              <h3>Appointment Requested!</h3>
+              <p>Thank you. Our team will confirm your appointment within 2 hours via phone and email.</p>
+              <a href="index.html" class="btn-pearl" style="display:inline-block;margin-top:20px">Return Home</a>
+            </div>
+          </form>
+          <div class="step-indicator"><div class="si" id="si1" data-step="1">1</div><div class="si-line"></div><div class="si" id="si2" data-step="2">2</div><div class="si-line"></div><div class="si" id="si3" data-step="3">3</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="container"><div class="footer-top-grid"><div class="footer-brand"><div class="logo footer-logo"><span class="logo-gem">◆</span><span class="logo-name">PearlDent</span></div><p>Mumbai's most trusted luxury dental studio.</p></div><div><h4>Navigation</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="blog.html">Blog</a></li><li><a href="appointment.html">Appointment</a></li><li><a href="contact.html">Contact</a></li></ul></div><div><h4>Contact</h4><ul><li>📍 14, BKC, Mumbai 400051</li><li>📞 +91 99887 76655</li></ul></div></div><div class="footer-bottom-bar"><p>© 2025 PearlDent. All rights reserved.</p></div></div></footer>
+  <div class="chatbot-btn" id="chatbotBtn"><span class="chatbot-icon">💬</span></div>
+  <div class="chatbot-window" id="chatbotWindow"><div class="chatbot-header"><div class="chatbot-avatar">🤖</div><div><strong>Pearl AI</strong><small>Usually replies instantly</small></div><button class="chatbot-close" id="chatbotClose">×</button></div><div class="chatbot-messages" id="chatMessages"><div class="chat-msg bot">Need help booking your appointment?</div><div class="chat-quick-replies"><button class="qr-btn">Available Slots</button><button class="qr-btn">Treatment Info</button></div></div><div class="chatbot-input"><input type="text" id="chatInput" placeholder="Ask me anything…" /><button id="chatSend">➤</button></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
